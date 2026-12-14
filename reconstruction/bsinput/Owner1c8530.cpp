@@ -1,4 +1,4 @@
-// Source exposure: mixed (CrashLogger PDB names; the pinned image listing).
+// Source exposure: mixed (the pinned image listing; the exemplar saw CrashLogger PDB names, none used here).
 // Code origin: original reconstruction from the pinned image listing; names as labelled below. Stamped as a twin of matched 0x1598ef0 (bsinput/BSWin32SystemUtility_1598ef0): source copied, names replaced by placeholders.
 // SPDX-License-Identifier: CC0-1.0
 // Adapted bodies: none

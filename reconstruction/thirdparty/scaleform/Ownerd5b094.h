@@ -1,5 +1,5 @@
-// Source exposure: mixed (pinned image listing; CrashLogger PDB names).
-// Code origin: original, from the pinned image listing; names also from the CrashLogger PDB. Stamped as a twin of matched 0xdf3c64 (thirdparty/scaleform/GFxLog_df3c64): source copied, names replaced by placeholders.
+// Source exposure: mixed (pinned image listing; the exemplar saw CrashLogger PDB names, none used here).
+// Code origin: original, from the pinned image listing. Stamped as a twin of matched 0xdf3c64 (thirdparty/scaleform/GFxLog_df3c64): source copied, names replaced by placeholders.
 // SPDX-License-Identifier: CC0-1.0
 // GFxLogPrimaryBase: GUESS(low); stand-ins for the base at 0 and the base at 0x18
 // Ownerd5b094: GUESS(low) STANDIN

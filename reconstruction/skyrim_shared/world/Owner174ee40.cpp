@@ -1,6 +1,6 @@
 // Source exposure: mixed
 // Code origin: Stamped as a twin of matched 0x288480 (skyrim_shared/world/TESObjectTREE): source copied, names replaced by placeholders.
-// Origin: original reconstruction from independently decoded target and anonymous sibling.
+// Owner174ee40::Function174ee40: SIBLING(fo4-private@1b765c70, author-permission); adaptation
 // Sibling source: fo4-private@1b765c70 src/Shared/TESForms/Objects/TESObjectTREE.cpp:215
 // 0x174ee40 Owner174ee40::Function174ee40
 // CI hash: 0x174ee40 ?Function174ee40@Owner174ee40@@QEAAXPEAVNiAVObject@@@Z

@@ -7,7 +7,7 @@
 // CI hash: 0x1528210 ??1Owner1528210@@UEAA@XZ
 #include "Owner1528210.h"
 
-// Clears all three owned LOD landscape textures before member and base destruction run.
+// Clears the three owned texture pointers before member and base destruction run.
 Owner1528210::~Owner1528210()
 {
     parentDiffuseTexture = nullptr;

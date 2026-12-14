@@ -13,7 +13,7 @@ public:
     void Function14af250(std::uint32_t a_index);
 
     void*         unk00;   // 00
-    unsigned char padTwin8[8];
+    unsigned char unk08[8];
     std::uint32_t count;   // 10
     std::uint32_t unk0C;   // 14
     Array150b830  array;   // 18

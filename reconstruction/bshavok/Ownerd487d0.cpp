@@ -4,7 +4,7 @@
 // CI hash: 0xd487d0 ?Functiond487d0@Ownerd487d0@@QEAAPEAXXZ
 #include "Ownerd487d0.h"
 
-// Returns the pointer stored at offset 0x60 of the frame.
+// Returns the pointer stored at offset 0x60 of this object.
 void* Ownerd487d0::Functiond487d0()
 {
     return unk60;

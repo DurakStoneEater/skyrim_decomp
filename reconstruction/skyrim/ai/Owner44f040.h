@@ -10,7 +10,6 @@
 class Owner44f040 : public PackageDataPrimaryBase, public PackageDataSecondaryBase
 {
 public:
-    Owner44f040();  // stand-in: defined in the .cpp so the compiler emits the vtables
     ~Owner44f040() override;
 
     TaggedStringHandle name;  // 10
@@ -18,4 +17,4 @@ public:
     std::uint64_t unk18;  // 18
 };
 static_assert(offsetof(Owner44f040, name) == 0x10, "handle offset");
-static_assert(sizeof(Owner44f040) == 0x20, "package data reference size");
+static_assert(sizeof(Owner44f040) == 0x20, "stand-in size");

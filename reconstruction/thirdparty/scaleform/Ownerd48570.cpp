@@ -5,8 +5,7 @@
 // CI hash: 0xd48570 ?Functiond48570@Ownerd48570@@QEAAPEAXXZ
 #include "Ownerd48570.h"
 
-// Returns the pointer stored at offset 0x38 of this object. The owner is not
-// identified by the evidence, so the file's class is used.
+// Returns the pointer stored at offset 0x38 of this object.
 void* Ownerd48570::Functiond48570()
 {
     return unk38;

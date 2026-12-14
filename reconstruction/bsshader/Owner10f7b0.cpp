@@ -8,7 +8,7 @@
 // count: GUESS(low) STANDIN
 #include "Owner10f7b0.h"
 
-// guess: same compiled code as matched 0x150b830 apart from relocated fields; its role here is not established.
+// guess: same compiled code as matched 0x150b830 apart from constants, offsets and relocated fields; its role here is not established.
 void Owner10f7b0::Function10f7b0(std::uint32_t a_index)
 {
     BSTArrayAllocatorFunctor<BSTArrayHeapAllocator> functor(reinterpret_cast<ImageSpaceEffect*>(this));
