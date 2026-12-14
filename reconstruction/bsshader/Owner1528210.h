@@ -3,7 +3,7 @@
 // SPDX-License-Identifier: MIT (CommonLibSSE-NG declarations, Copyright (c) 2018 Ryan-rsm-McKenzie; full text: licenses/CommonLibSSE-NG.txt)
 // Adapted bodies: none known. The origin check reports NiPointer::~NiPointer as similar to momusdigital/fnv_decomp@2b07cb3e src/fallout/ai/movement/actormover.cpp:794 (CC0-1.0); that upstream file was not opened while drafting and nothing was adapted from it.
 // Sibling source: momusdigital/fnv_decomp@2b07cb3e src/fallout/ai/movement/actormover.cpp:794 resembles NiPointer::~NiPointer (not opened while drafting; nothing was adapted from it; CC0-1.0)
-// Base form: local stand-ins (BSShaderMaterial, BSLightingShaderMaterialBase, NiRefObject, NiSourceTexture, NiPointer, MemoryManager; standalone unit keeps shared BSLightingShaderMaterialBase.h unchanged per cookbook rule 31).
+// Base form: stand-ins included from the exemplar header.
 // BSShaderMaterial, BSShaderMaterial::Feature, BSShaderMaterial::Create, BSShaderMaterial::CopyMembers, BSShaderMaterial::GetFeature, BSLightingShaderMaterialBase::ClearTextures, BSLightingShaderMaterialBase::ReceiveValuesFromRootMaterial, BSLightingShaderMaterialBase::GetTextures, NiSourceTexture, NiPointer, MemoryManager::Allocate: STANDIN COMMUNITY(CharmedBaryon/CommonLibSSE-NG@b93280e, MIT)
 // g_memoryManager, g_memoryManagerGuard, InitMemoryManager: GUESS(low) STANDIN
 // Owner1528210: GUESS(low) STANDIN
@@ -14,21 +14,6 @@
 class Owner1528210 : public BSLightingShaderMaterialBase
 {
 public:
-    static void* operator new(std::size_t a_size)
-    {
-        if (g_memoryManagerGuard != 2) {
-            InitMemoryManager(&g_memoryManager, &g_memoryManagerGuard);
-        }
-        return g_memoryManager.Allocate(static_cast<std::uint32_t>(a_size), 0, false);
-    }
-
-    Owner1528210()
-        : terrainTexOffsetX(0.0f)
-        , terrainTexOffsetY(0.0f)
-        , terrainTexFade(0.0f)
-    {
-    }
-
     ~Owner1528210() override;
     BSShaderMaterial* Create() override;
     void CopyMembers(BSShaderMaterial* a_src) override;             // 02
